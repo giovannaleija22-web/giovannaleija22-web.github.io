@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Giovanna Jamila Leija Castillo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #2c3e50 30%, #f4f4f4 30%);
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      width: 100%;
+      padding: 40px 0;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+      letter-spacing: 1px;
+    }
+
+    .section {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      padding: 35px 50px;
+      width: 80%;
+      max-width: 900px;
+      margin: 25px 0;
+      transition: transform 0.3s, box-shadow 0.3s;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeIn 0.6s forwards;
+    }
+
+    .section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 28px rgba(0,0,0,0.15);
+    }
+
+    @keyframes fadeIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .section h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: #2c3e50;
+      margin-bottom: 20px;
+      font-size: 1.8em;
+      border-bottom: 3px solid;
+      border-image: linear-gradient(to right, #3498DB, #2c3e50) 1;
+      padding-bottom: 5px;
+      display: inline-block;
+    }
+
+    .section p, .section ul {
+      font-size: 1.15em;
+      color: #555;
+    }
+
+    .section ul {
+      list-style-type: disc;
+      padding-left: 25px;
+    }
+
+    .section li {
+      margin: 15px 0;
+    }
+
+    .social {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin: 40px 0;
+    }
+
+    .social a {
+      transition: transform 0.3s, filter 0.3s;
+    }
+
+    .social a:hover {
+      transform: scale(1.15);
+      filter: brightness(1.2) drop-shadow(0 0 5px #3498DB);
+    }
+
+    .social img {
+      width: 50px;
+      height: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        padding: 25px 20px;
+        width: 90%;
+      }
+
+      header h1 {
+        font-size: 2.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Giovanna Jamila Leija Castillo</h1>
+  </header>
+
+  <div class="section">
+    <p>
+      Estudiante de Ingeniería en Desarrollo y Gestión de Software, especializada en desarrollo web, con experiencia práctica en entornos profesionales, incluyendo el diseño y mejora de páginas web y trabajo en equipo. Me destaco por mi proactividad, responsabilidad y facilidad para aprender, así como por mi capacidad para adaptarme a retos y colaborar efectivamente en proyectos. Mi objetivo es seguir creciendo en el área de desarrollo, contribuyendo con proyectos innovadores y funcionales, y aportando valor en cada desafío que asuma.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Proyectos Integradores</h2>
+    <ul>
+      <li><strong>Página web para LADESA (2024, mayo – agosto):</strong> Desarrollo y mejora del sitio web de la empresa Lamina Desplegada, optimizando el diseño visual y la presentación de productos para ofrecer una experiencia más atractiva y profesional.</li>
+      <li><strong>Báscula digital con Arduino (2024, enero – abril):</strong> Colaboración en el diseño e implementación de una báscula digital integrada con un Arduino y conectada a la computadora para registrar y mostrar el peso.</li>
+      <li><strong>Blue Card (2023, mayo – agosto):</strong> Aplicación web que permitía a los usuarios registrarse, obtener una tarjeta virtual y realizar recargas directamente desde la plataforma.</li>
+    </ul>
+  </div>
+
+  <div class="section social">
+    <a href="https://github.com/giovannaleija22-web" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub">
+    </a>
+    <a href="https://www.linkedin.com/in/giovanna-leija-9851b0385" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn">
+  </div>
+
+</body>
+</html>
